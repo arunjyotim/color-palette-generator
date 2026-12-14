@@ -1,157 +1,159 @@
 :root {
   color-scheme: light dark;
   --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
-  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;  
   --radius: 8px;
   --radius-btn: 8px;
   --space-1: 0.250rem;
   --space-2: 0.500rem;
   --space-3: 0.750rem;
   --space-4: 1.000rem;
-  --space-5: 1.500rem;
+  --space-5: 1.500rem;  
   --dur: 140ms;
   --ease: ease-out;
   --shadow: none;
   --accent: #2f6f55;
   --on-accent: #ffffff;
   --accent-hover: color-mix(in srgb, var(--accent) 86%, black);
-  --accent-soft: color-mix(in srgb, var(--accent) 14%, var(--bg));
+  --accent-soft: color-mix(in srgb, var(--accent) 14%, var(--bg));  
   --bg: #f6f6f5;
   --surface: #ffffff;
   --surface-2: #eeeeec;
   --line: #dcdcd8;
   --text: #1b1b1a;
   --muted: #62625e;
-}
+}  
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #151514;
     --surface: #1d1d1c;
     --surface-2: #262625;
     --line: #353533;
-    --text: #ececea;
+    --text: #ececea;  
     --muted: #a0a09b;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #151514;
-  --surface: #1d1d1c;
+  --surface: #1d1d1c;  
   --surface-2: #262625;
   --line: #353533;
   --text: #ececea;
   --muted: #a0a09b;
 }
 * {
-  box-sizing: border-box;
+  box-sizing: border-box;  
   margin: 0;
   padding: 0;
 }
 body {
   background-color: var(--bg);
   color: var(--text);
-  font-family: var(--font);
+  font-family: var(--font);  
   line-height: 1.5;
   padding: var(--space-5);
 }
 .container {
   max-width: 600px;
   margin: 0 auto;
-}
+}  
 h1 {
   font-size: 1.75rem;
   font-weight: 600;
   margin-bottom: var(--space-2);
 }
 .lead {
-  color: var(--muted);
+  color: var(--muted);  
   margin-bottom: var(--space-4);
 }
 .controls {
   margin-bottom: var(--space-4);
 }
 .btn {
-  background-color: var(--accent);
+  background-color: var(--accent);  
   border: 1px solid var(--accent);
   border-radius: var(--radius-btn);
   color: var(--on-accent);
   cursor: pointer;
   font-family: var(--font);
   font-size: 0.950rem;
-  font-weight: 500;
+  font-weight: 500;  
   padding: var(--space-2) var(--space-4);
   transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
 .btn:hover {
   background-color: var(--accent-hover);
 }
-.btn:active {
+.btn:active {  
   transform: translateY(1px);
 }
 .btn:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
-.palette {
+.palette {  
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
 }
 .swatch {
   align-items: center;
-  background-color: var(--surface);
+  background-color: var(--surface);  
   border: 1px solid var(--line);
   border-radius: var(--radius);
   display: flex;
   justify-content: space-between;
   padding: var(--space-3);
   transition: border-color var(--dur) var(--ease);
-}
+}  
 .swatch:hover {
   border-color: var(--muted);
 }
 .swatch-color {
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  height: 40px;
+  height: 40px;  
   width: 60px;
 }
 .swatch-info {
   display: flex;
   flex: 1;
   gap: var(--space-4);
-  margin-left: var(--space-4);
+  margin-left: var(--space-4);  
 }
 .swatch-hex {
   font-family: var(--font-mono);
   font-weight: 600;
 }
 .swatch-rgb {
-  color: var(--muted);
+  color: var(--muted);  
   font-family: var(--font-mono);
 }
 .toast {
   background-color: var(--surface-2);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  bottom: var(--space-4);
+  bottom: var(--space-4);  
   color: var(--text);
   font-size: 0.875rem;
   opacity: 0;
   padding: var(--space-2) var(--space-3);
   position: fixed;
   right: var(--space-4);
-  transition: opacity var(--dur) var(--ease);
+  transition: opacity var(--dur) var(--ease);  
   pointer-events: none;
 }
 .toast.show {
   opacity: 1;
 }
 @media (prefers-reduced-motion: reduce) {
-  * {
+  * {  
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
 }
+
+
